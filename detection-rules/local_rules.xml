@@ -1,0 +1,10 @@
+
+<group name="local,windows,sysmon,">
+
+  <rule id="100010" level="7">
+    <if_sid>92027</if_sid>
+    <description>Custom detection: PowerShell spawned another PowerShell process.</description>
+    <group>windows,sysmon,powershell,</group>
+  </rule>
+
+</group>
